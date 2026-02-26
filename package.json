@@ -1,0 +1,17 @@
+{
+  "name": "devops-lab",
+  "version": "1.0.0",
+  "description": "Laboratorio de CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest",
+    "lint": "echo 'Simulando análisis estático...' && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
